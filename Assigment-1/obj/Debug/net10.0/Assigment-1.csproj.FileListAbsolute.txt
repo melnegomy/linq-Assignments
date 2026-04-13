@@ -1,0 +1,14 @@
+D:\programming\Route\Linq\Linq\Assigment-1\bin\Debug\net10.0\Assigment-1.exe
+D:\programming\Route\Linq\Linq\Assigment-1\bin\Debug\net10.0\Assigment-1.deps.json
+D:\programming\Route\Linq\Linq\Assigment-1\bin\Debug\net10.0\Assigment-1.runtimeconfig.json
+D:\programming\Route\Linq\Linq\Assigment-1\bin\Debug\net10.0\Assigment-1.dll
+D:\programming\Route\Linq\Linq\Assigment-1\bin\Debug\net10.0\Assigment-1.pdb
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.AssemblyInfoInputs.cache
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.AssemblyInfo.cs
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.csproj.CoreCompileInputs.cache
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.dll
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\refint\Assigment-1.dll
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.pdb
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\Assigment-1.genruntimeconfig.cache
+D:\programming\Route\Linq\Linq\Assigment-1\obj\Debug\net10.0\ref\Assigment-1.dll
